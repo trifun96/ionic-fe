@@ -1,0 +1,35 @@
+.center {
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.center h1 {
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.center p {
+  font-size: 16px;
+  color: #666;
+  max-width: 340px;
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+.center ion-button {
+  width: 220px;
+  border-radius: 14px;
+  font-size: 16px;
+}
+
+.center ion-button + ion-button {
+  margin-top: 12px;
+}
+
+.center .dashboard-btn {
+  margin-top: 20px;
+}

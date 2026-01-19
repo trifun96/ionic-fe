@@ -1,0 +1,50 @@
+.profile-dropdown {
+  position: absolute;
+  top: 60px;
+  right: 16px;
+  background: #ffffff;
+  padding: 14px;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+  z-index: 9999;
+  min-width: 180px;
+  animation: fadeIn 0.15s ease-out;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.profile-dropdown p {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 500;
+  color: #333;
+  cursor: pointer;
+}
+
+.profile-dropdown button {
+  background: none;
+  border: none;
+  padding: 10px 0px;
+  width: 100%;
+  text-align: left;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.profile-dropdown button:hover {
+  background: #f2f2f2;
+}
+
+.profile-btn{
+    font-size: 17px;
+    color: grey;
+    padding:10px;
+}
+
+.refresh{
+    cursor: pointer;
+}

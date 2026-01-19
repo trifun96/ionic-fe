@@ -1,0 +1,63 @@
+.profile-content {
+  padding: 16px;
+  background: #f6f6f6;
+}
+
+.empty-orders {
+  text-align: center;
+  margin-top: 40px;
+  color: #666;
+}
+
+.order-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 16px;
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.order-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.order-item img {
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.order-item p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.order-item small {
+  color: #777;
+}
+
+.order-total {
+  margin-top: 10px;
+  font-size: 15px;
+}
+
+.order-status {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #2e7d32;
+}
+
+.button{
+padding: 20px;
+}
